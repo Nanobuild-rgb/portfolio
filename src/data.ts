@@ -16,7 +16,7 @@ export const profile = {
 }
 
 export const stats = [
-  { value: 12, suffix: '', label: 'products & case studies built' },
+  { value: 11, suffix: '', label: 'products & case studies built' },
   { value: 3, suffix: '', label: 'continents studied across' },
   { value: 35, suffix: '%', label: 'organic engagement lift, INBUSH 2025' },
   { value: 50, suffix: '+', label: 'digital assets designed' },
@@ -48,7 +48,7 @@ export const timeline: TimelineItem[] = [
     title: 'PG Programme in Applied AI & Agentic Systems',
     org: 'Masters’ Union',
     kind: 'edu',
-    points: ['Applied AI Challenge (Aaina), Paytm × Sarvam Build for Bharat, InstaHelp and PhurrCart cases.'],
+    points: ['Applied AI Challenge (Aaina), Paytm × Sarvam Build for Bharat and the InstaHelp case.'],
   },
   {
     when: 'Jul 2025 — Present',
@@ -118,7 +118,6 @@ export const projects: Project[] = [
     category: 'AI Products',
     team: 'Solo · Paytm × Sarvam Build for Bharat',
     stack: ['Python', 'Streamlit', 'Sarvam AI', 'Gemini'],
-    image: img('kirana.webp'),
     links: [
       { label: 'Live app', href: 'https://paytm-merchant-copilot.streamlit.app/' },
       { label: 'Code', href: 'https://github.com/Nanobuild-rgb/paytm-merchant-copilot' },
@@ -154,7 +153,6 @@ export const projects: Project[] = [
     category: 'AI Products',
     team: 'Team 14 · built the prototype',
     stack: ['Next.js', 'TypeScript', 'Claude API'],
-    image: img('instahelp.webp'),
     hue: 265,
   },
   {
@@ -175,7 +173,6 @@ export const projects: Project[] = [
     category: 'AI Products',
     team: 'Solo',
     stack: ['Next.js', 'Claude API', 'Prisma'],
-    image: img('groundwork.webp'),
     hue: 150,
   },
   {
@@ -200,6 +197,7 @@ export const projects: Project[] = [
   },
   {
     id: 'tip-of-tongue',
+    logo: img('tip-of-tongue.webp'),
     name: 'Tip of Tongue AI',
     what: 'Reverse-dictionary mobile app: describe a word vaguely and an on-device model finds it.',
     category: 'AI Products',
@@ -216,15 +214,6 @@ export const projects: Project[] = [
     team: 'Solo',
     stack: ['Python', 'PydanticAI', 'MCP'],
     hue: 22,
-  },
-  {
-    id: 'phurrcart',
-    name: 'PhurrCart: The 10-Minute Mirage',
-    what: 'Quick-commerce data case: cleaned 13 sources and showed a dashboard 89% on-time rate was ~54% by customer OTP.',
-    category: 'Strategy & Research',
-    team: 'Team case · Navigator',
-    stack: ['Python', 'pandas', 'Board deck'],
-    hue: 10,
   },
   {
     id: 'invoice',

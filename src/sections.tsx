@@ -315,7 +315,7 @@ export function About() {
         <Reveal>
           <span className="kicker">About</span>
           <p className="about-lead">
-            I study problems where they actually happen: a textile godown, a kirana counter, a quick-commerce dashboard. Then I ship the smallest AI product that proves the fix.
+            I study problems where they actually happen: a textile godown, a kirana counter, a skincare consultation. Then I ship the smallest AI product that proves the fix.
           </p>
           <p className="muted">{profile.intro}</p>
         </Reveal>
@@ -330,6 +330,32 @@ export function About() {
           ))}
         </div>
       </div>
+    </section>
+  )
+}
+
+/* ---------- marquee ---------- */
+
+const marqueeRows = [
+  ['Claude API', 'MCP', 'AI agents', 'RAG', 'Sarvam AI', 'Gemini', 'Ollama', 'PydanticAI', 'n8n', 'Voice UX', 'Prompt engineering'],
+  ['PRDs', 'MVP validation', 'Metric design', 'Next.js', 'React', 'Python', 'Streamlit', 'SQLite', 'Financial modelling', 'Import logistics', 'Bloomberg'],
+]
+
+export function Marquee() {
+  return (
+    <section className="marquee" aria-label="Tools and skills">
+      {marqueeRows.map((row, i) => (
+        <div key={i} className={`marquee-row ${i % 2 ? 'marquee-row--rev' : ''}`}>
+          <div className="marquee-track">
+            {[...row, ...row].map((t, j) => (
+              <span key={j} className="marquee-item" aria-hidden={j >= row.length}>
+                {t}
+                <i className="marquee-star">✦</i>
+              </span>
+            ))}
+          </div>
+        </div>
+      ))}
     </section>
   )
 }

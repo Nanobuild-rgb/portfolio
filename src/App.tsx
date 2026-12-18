@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import Lenis from 'lenis'
-import { About, Contact, Credentials, Cursor, Expertise, Footer, Hero, Journey, Nav, ScrollProgress, Work } from './sections'
+import { About, Contact, Credentials, Marquee, Cursor, Expertise, Footer, Hero, Journey, Nav, ScrollProgress, Work } from './sections'
 
 function useTheme() {
   const [theme, setTheme] = useState(() => localStorage.getItem('theme') ?? 'dark')
@@ -35,6 +35,7 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <Marquee />
         <Expertise />
         <Journey />
         <Work />
