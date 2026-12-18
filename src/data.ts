@@ -4,7 +4,7 @@ const img = (f: string) => `${import.meta.env.BASE_URL}img/${f}`
 
 export const profile = {
   name: 'Divyansh Arora',
-  roleLine: 'AI Product Manager in the making',
+  roleLine: 'AI builder & product thinker',
   rotating: ['AI products for Bharat', 'agents that stay safe', 'ERPs that replace Excel', 'briefs grounded in evidence'],
   intro:
     'PG Programme in Applied AI & Agentic Systems at Masters’ Union. BBA from Amity’s 3-Continents Programme with study in the UK and the USA. I turn real business problems into AI products and build the prototypes myself.',

@@ -239,7 +239,7 @@ export function Hero() {
       <WaveCanvas />
       <div className="hero-inner">
         <motion.p className="eyebrow" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>
-          <span className="dot" /> Open to AI PM & product internships
+          <span className="dot" /> Open to AI roles, internships & projects
         </motion.p>
         <h1 className="hero-name" aria-label={profile.name}>
           {words.map((word) => (
@@ -649,7 +649,7 @@ export function Contact() {
           <br />
           <span className="grad">Let&apos;s talk.</span>
         </h2>
-        <p className="muted contact-sub">Open to AI PM, product and AI-related internships and projects.</p>
+        <p className="muted contact-sub">Open to any AI role, internship or project: product, building, automation or research.</p>
       </Reveal>
       <Reveal delay={0.15} className="contact-actions">
         <Magnetic>
