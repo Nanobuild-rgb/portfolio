@@ -675,10 +675,6 @@ export function Footer() {
   return (
     <footer className="footer">
       <span>© {new Date().getFullYear()} {profile.name}</span>
-      <span className="muted">
-        Layout inspired by Yuji Sato&apos;s{' '}
-        <a href="https://github.com/yujisatojr/react-portfolio-template" target="_blank" rel="noreferrer">react-portfolio-template</a>
-      </span>
     </footer>
   )
 }
